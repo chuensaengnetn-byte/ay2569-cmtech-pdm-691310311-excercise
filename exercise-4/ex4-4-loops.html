@@ -1,26 +1,20 @@
 <!DOCTYPE html>
 <html>
 	<body>
-		<h2>Greeting</h2>
-		<p id="demoConditions"></p>
+		<h2>Counting to 1000</h2>
+		<p id="demoLoops"></p>
 		<script>
-			let hour = 19 ;
-			let isWeekend = false;
-			let greeting = ""
-			if (hour < 12) {
-				greeting = "good morning";
-			} else if (hour < 18){
-				greeting = "good day"
-			} else {
-				greeting = "good evening"
+			let text = "";
+			for (let i = 1 ; i <= 1000; i++){
+
+				if (i ===311){
+					continue;
+				}
+
+				text += i + " ";
 			}
-
-			let dayType = isWeekend ? Weekend : "workday";
-
-			document.getElementById("demoConditions")
-			.innerHTML = greeting + " - " + dayType 
+			document.getElementById("demoLoops")
+			.innerHTML = text;
 		</script>
 	</body>
-
-
 </html>
